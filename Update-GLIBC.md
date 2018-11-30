@@ -1,12 +1,12 @@
-# Error message
+## Error message
 "version 'GLIBC_2.27' not found"
 
-# Problem
+## Problem
 A cross-compiling problem caused by different versions of glibc between the platform where you compiled and the BBB where you copied the executable and tried to run.
 Check if this is your case in each platform with:
 `ldd --version`
 
-# Solution 
+## Solution 
 To upgrade glibc I followed one of this solutions:
 1. Open sources.list
 > `nano /etc/apt/sources.list`
@@ -20,5 +20,5 @@ To upgrade glibc I followed one of this solutions:
 5. Check installed version with:
 > `ldd --version`
 
-# Link
+## Link
 https://debihiga.wordpress.com/beaglebone-black-troubleshooting/
