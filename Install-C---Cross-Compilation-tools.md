@@ -29,4 +29,7 @@ For compilation I use a PC with Debian
 Find all gnuabihf tools : > apt-cache search gnueabihf<BR>
 Find all arm related tools : > apt-cache search armhf
 
+### References:
+http://exploringbeaglebone.com/chapter7/
+
 
