@@ -19,3 +19,6 @@ To upgrade glibc I followed one of this solutions:
 4. Remove the line added in sources.list
 5. Check installed version with:
 > `ldd --version`
+
+# Link
+https://debihiga.wordpress.com/beaglebone-black-troubleshooting/
