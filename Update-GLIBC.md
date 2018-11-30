@@ -9,12 +9,12 @@ Check if this is your case in each platform with:
 # Solution 
 To upgrade glibc I followed one of this solutions:
 1. Open sources.list
-`nano /etc/apt/sources.list`
+> `nano /etc/apt/sources.list`
 2. Add the following line:
 > deb http://ftp.debian.org/debian sid main
 3. Update and install
-`sudo apt-get update`
-`sudo apt-get -t sid install libc6 libc6-dev libc6-dbg`
+> `sudo apt-get update`
+> `sudo apt-get -t sid install libc6 libc6-dev libc6-dbg`
 4. Remove the line added in sources.list
 5. Check installed version with:
-`ldd --version`
+> `ldd --version`
