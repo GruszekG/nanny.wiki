@@ -15,6 +15,11 @@
 ### 3.1. Open "Install new software"
 > Help -> Install New Software ...
 ### 3.2. Add source and filter 
-> Work with: Luna - http://download.eclipse.org/releases/Luna<BR>
+> Work with: Photon - http://download.eclipse.org/releases/Photon<BR>
 > Filter: remote
+### 3.3. Install 
+> Mark extensions:
+> - General Purpose Tools -> Remote System Explorer End-User Runtime
+> - General Purpose Tools -> Remote System Explorer User Actions
 
+> Click "Next" and install chosen extensions.
