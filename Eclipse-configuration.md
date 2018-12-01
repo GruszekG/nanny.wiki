@@ -44,7 +44,19 @@
 > ssh-add
 ### 5.3. Check access
 > ssh debian@<BBB_ip_address>
-## 6. Set copping output file to BBB
+## 6. Coppy output file to BBB after build
 > Project properticie -> C/C++ Build -> Settings -> Build Steps <BR>
 > Set post-build steps command:
 > scp TestArm debian@<BBB_ip_address>:/home/debian/BBB
+## 7. Configure remote debug
+### 7.1. Install GDB server on BBB
+> sudo apt-get install gdbserver
+### 7.2. Install multi architecture GDB on your desktop
+> sudo apt-get install gdb-multiarch
+### 7.3 Set multi architecture GDB
+> Create file ".gdbinit" in eclipse workspace <BR>
+> Write to ".gdbinit" file in one line: set architecture arm
+### 7.3. Configure remote debug in eclipse
+> Debug Configuration -> C/C++ Remote Application -> New <BR>
+> Debugger -> Main -> GDB debugger: /user/bin/gdb-multiarch <BR>
+> Debugger -> Main -> GDB command file: <path to created ".gdbinit">
