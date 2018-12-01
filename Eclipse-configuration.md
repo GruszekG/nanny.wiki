@@ -63,3 +63,6 @@
 > Debugger -> Main -> Remote Absolute File Path for C/C++ Application: /home/debian/BBB/TestArm //executable file - BBB location <BR>
 > Debugger -> Shared Libraries -> Add: /usr/arm-linux-gnueabihf/lib
 ## 8. Try to debug :)
+
+### References
+http://exploringbeaglebone.com/chapter7/
