@@ -23,3 +23,28 @@
 > - General Purpose Tools -> Remote System Explorer User Actions
 
 > Click "Next" and install chosen extensions.
+## 4. Set remote system view
+### 4.1. Open remote view
+> Window -> Show View -> Other -> Remote Systems -> Remote System
+### 4.2. Add connection to BBB
+> RMB on Remote Systems -> New Connection -> Linux -> Next<BR>
+> Host name: <BBB_ip_address> <BR>
+> Connection name: BeagleBone Black <BR>
+> Files Configuration: ssh.files <BR>
+> Process Configuration: processes.shell.linux <BR>
+> Shells Configuration: ssh.shells <BR>
+### 4.3. Connect to BBB
+> RMB on BeagleBone Black in Remote Systems View -> Connect <BR>
+> Put user name and password (for clear Debian BBB image: user: debian, password: temppwd)
+## 5. Set full access to BBB for your desktop
+### 5.1. Generate SSH key
+> ssh-keygen
+### 5.2. Copy SSH key to BBB
+> ssh-copy-id debian@<BBB_ip_address>
+> ssh-add
+### 5.3. Check access
+> ssh debian@<BBB_ip_address>
+## 6. Set copping output file to BBB
+> Project properticie -> C/C++ Build -> Settings -> Build Steps <BR>
+> Set post-build steps command:
+> scp TestArm debian@<BBB_ip_address>:/home/debian/BBB
