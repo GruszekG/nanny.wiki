@@ -19,7 +19,7 @@
 > make <BR>
 > make install
 ### 4. Copy compiled OpenCv libs to BBB
-> scp ~/opencv/platforms/linux/build_hardfp/lib debian@\<BBB ip address\>:/usr/local/lib
+> scp ~/opencv/platforms/linux/build_hardfp/lib debian@\<BBB_ip_address\>:/usr/local/lib
 
 ### References:
 https://docs.opencv.org/3.4/d0/d76/tutorial_arm_crosscompile_with_cmake.html
