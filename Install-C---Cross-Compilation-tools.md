@@ -17,7 +17,7 @@ For compilation I use a PC with Debian
 ### 2.3. Install packages
 > sudo apt-get install emdebian-archive-keyring<BR>
 > sudo apt-get update<BR>
-> sudo apt-get install libc6-dev-armhf-cross binutils-arm-linux-armgnueabihf linux-libc-dev-armhf-cross libstdc++6-armhf-cross<BR>
+> sudo apt-get install crossbuild-essential-armhf<BR>
 > sudo apt-get install g++-8-arm-linux-gnueabihf
 
 ## 3. Create symbolic link to cross compiler
