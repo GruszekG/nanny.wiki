@@ -57,7 +57,7 @@
 > Write to ".gdbinit" file in one line: set architecture arm
 ### 7.3. Configure remote debug in eclipse
 > Debug Configuration -> C/C++ Remote Application -> New <BR>
-> Debugger -> Main -> GDB debugger: /user/bin/gdb-multiarch <BR>
+> Debugger -> Main -> GDB debugger: /usr/bin/gdb-multiarch <BR>
 > Debugger -> Main -> GDB command file: <path to created ".gdbinit"> <BR>
 > Debugger -> Main -> Remote Absolute File Path for C/C++ Application: /home/debian/BBB/TestArm //executable file - BBB location <BR>
 > Debugger -> Shared Libraries -> Add: /usr/arm-linux-gnueabihf/lib
