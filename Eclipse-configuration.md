@@ -41,7 +41,6 @@
 > ssh-keygen
 ### 5.2. Copy SSH key to BBB
 > ssh-copy-id debian@<BBB_ip_address>
-> ssh-add
 ### 5.3. Check access
 > ssh debian@<BBB_ip_address>
 ## 6. Coppy output file to BBB after build
