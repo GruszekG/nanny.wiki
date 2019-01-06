@@ -43,7 +43,7 @@
 > ssh-copy-id debian@<BBB_ip_address>
 ### 5.3. Check access
 > ssh debian@<BBB_ip_address>
-## 6. Coppy output file to BBB after build
+## 6. Copy output file to BBB after build
 > Project properticie -> C/C++ Build -> Settings -> Build Steps <BR>
 > Set post-build steps command:
 > scp TestArm debian@<BBB_ip_address>:/home/debian/BBB
