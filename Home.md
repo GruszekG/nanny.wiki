@@ -3,3 +3,4 @@
 2. [Eclipse configuration](https://github.com/GruszekG/nanny/wiki/Eclipse-configuration)
 3. [Cross compile opencv](https://github.com/GruszekG/nanny/wiki/Cross-compile-OpenCv)
 4. [Update GLIBC on BBB](https://github.com/GruszekG/nanny/wiki/Update-GLIBC)
+4. [Enable UART4 pins](https://github.com/GruszekG/nanny/wiki/Enable-UART-pins)
