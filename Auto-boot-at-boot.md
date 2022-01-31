@@ -1,13 +1,3 @@
-## 1. Required packages:
-- Git
-- CMake
-- gcc-arm-linux-gnueabihf
-## 2. Get OpenCv source code:
- - Clone OpenCV repository <BR>
-> git clone https://github.com/opencv/opencv <BR>
- - Get the release version (for example version 4.0.0) <BR>
-> git checkout 4.0.0
-
 ## 1. Connect your drive to BBB.
 ## 2. Check UUID of your drive:
 > blkid
