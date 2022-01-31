@@ -4,3 +4,4 @@
 3. [Cross compile opencv](https://github.com/GruszekG/nanny/wiki/Cross-compile-OpenCv)
 4. [Update GLIBC on BBB](https://github.com/GruszekG/nanny/wiki/Update-GLIBC)
 5. [Enable UART4 pins](https://github.com/GruszekG/nanny/wiki/Enable-UART-pins)
+5  [Auto-mount at boot](https://github.com/GruszekG/nanny/wiki/Auto-mount-at-boot)
