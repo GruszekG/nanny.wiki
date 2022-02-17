@@ -6,7 +6,19 @@ A cross-compiling problem caused by different versions of glibc between the plat
 Check if this is your case in each platform with:
 `ldd --version`
 
-## Solution 
+## Solution 1
+Downgrade the tool chain version.
+1. Beaglebone GLIBC version:
+> debian@beaglebone:~$ ldd --version 
+> ldd (Debian GLIBC 2.28-10) 2.28
+> Copyright (C) 2018 Free Software Foundation, Inc.
+> This is free software; see the source for copying conditions.  There is NO
+> warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+> Written by Roland McGrath and Ulrich Drepper.
+2. Set tool chain version at Ubuntu 20.04:
+> arm-linux-gnueabihf-g++ -> arm-linux-gnueabihf-g++-8
+
+## Solution 2 (failed with the new BBB image)
 To upgrade glibc I followed one of this solutions:
 1. Open sources.list
 > `nano /etc/apt/sources.list`
